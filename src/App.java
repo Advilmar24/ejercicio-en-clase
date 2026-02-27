@@ -6,6 +6,7 @@ public class App {
         int bResta = 2;
 
         int resta = aResta + bResta;
+        int resultadoo = aResta + bResta;
 
     }
 }
