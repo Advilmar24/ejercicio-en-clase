@@ -5,7 +5,7 @@ public class App {
         int a = 3;
         int b = 2;
 
-        int resultado = a + b;
+        int resultadoo = a + b;
 
     }
 }
